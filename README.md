@@ -1,24 +1,20 @@
-# Agile Software Development Lifecycle (CS-250)
+# SNHU Travel · Sprint review and retrospective
 
-**Jamir Nelson** · B.S. Computer Science · Southern New Hampshire University
+**Jamir Nelson** · CS 250 · Southern New Hampshire University
 
-A sprint review and retrospective for the SNHU Travel project, focused on Agile collaboration and translating user stories into development priorities.
 
-**Focus:** Scrum · Agile delivery · product backlog · user stories · continuous improvement
+In the developer role on a simulated travel project, I examined how a team turns a traveler’s request into a feature that a tester can verify. The [sprint review and retrospective](CS%20250%20Final%20Project.docx) covers backlog decisions, changing requirements and communication across Scrum roles.
 
-## Featured artifact
+## Worked example · A traveler compares destinations
 
-[Sprint review and retrospective](CS%20250%20Final%20Project.docx)
+A traveler wants to browse a short list of destinations before choosing where to go. The request sounds simple until someone asks what should happen when the list changes.
 
-## What this project demonstrates
+| Sprint activity | Decision or check |
+|---|---|
+| Backlog refinement | Agree on which five destinations to show and what each entry needs. |
+| Development | Keep a destination’s name, image and description together when the list is reordered. |
+| Testing | Move the last destination to the top and verify that its image and description move with it. |
+| Sprint review | Ask a stakeholder to compare two options and identify any missing information. |
+| Retrospective | Decide whether agreeing on the reorder example earlier would have saved rework. |
 
-- Understanding Product Owner, Developer, Tester, and Scrum Master responsibilities.
-- Breaking requirements into user stories and prioritizing a product backlog.
-- Responding to changing requirements through iterative delivery.
-- Using Daily Scrums, sprint reviews, retrospectives, pair programming, and feedback to improve communication.
-
-## Takeaways
-
-Clear user stories make the intended outcome visible to developers and testers. Iterative delivery supports early feedback, while transparent team communication helps reduce knowledge silos and rework.
-
-**Scope:** course retrospective; no application source code is included in this repository.
+This example illustrates how I would apply the retrospective. The review asks whether the feature helps a traveler choose. The retrospective asks how the team could discover a mismatch sooner.
